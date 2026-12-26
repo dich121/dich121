@@ -1,16 +1,19 @@
-## Hi there 👋
+# 冀有奇
 
-<!--
-**dich121/dich121** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+中国海洋大学 · 软件工程本科（2028 届）
 
-Here are some ideas to get you started:
+**测试开发 / Python 后端方向**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 代表项目
+
+### [Healthchecks 复刻版](https://github.com/dich121/healthchecks-replica)
+
+基于 Django 的定时任务心跳监控与告警平台：固定周期 / Cron + 宽限期、事务内状态迁移、`select_for_update`、事务 outbox 去重、通知失败重试与退避、同渠道保序、Webhook HMAC-SHA256 签名；37 个 unittest / Django TestCase 测试。
+
+### [GreenShield 绿盾](https://github.com/dich121/GreenShield)
+
+作物病害初筛与复核系统（软件工程课程项目 · 3 人团队）。负责开放集拒识、图像鲁棒性评测与质量门：20 组受控退化实验，Energy 未知样本拦截率 70.87%、已知样本误拒率 5.29%。
+
+## 技术栈
+
+Python · Django · MySQL / SQLite · unittest · Git · Docker Hub / Docker Compose · PyTorch
