@@ -16,4 +16,4 @@
 
 ## 技术栈
 
-Python · Django · MySQL / SQLite · unittest · Git · Docker Hub / Docker Compose · PyTorch
+Python · Django · MySQL / SQLite · unittest · Git · Docker Compose · PyTorch
