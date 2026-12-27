@@ -2,9 +2,13 @@
 
 中国海洋大学 · 软件工程本科（2028 届）
 
-**测试开发 / Python 后端方向**
+**C++ 开发 / 测试开发 / Python 后端方向**
 
 ## 代表项目
+
+### [cpp-heartbeat-monitor](https://github.com/dich121/cpp-heartbeat-monitor)
+
+用 C++17 + Linux epoll 实现的定时任务心跳监控服务：非阻塞 HTTP/1.1 keep-alive、mutex / condition_variable 定时线程、超时 → 恢复正常的状态机，39 个 GoogleTest；ASan/UBSan 与 GitHub Actions CI 通过。
 
 ### [Healthchecks 复刻版](https://github.com/dich121/healthchecks-replica)
 
@@ -16,4 +20,4 @@
 
 ## 技术栈
 
-Python · Django · MySQL / SQLite · unittest · Git · Docker Compose · PyTorch
+C++17 · Linux · epoll · CMake · GoogleTest · Python · Django · MySQL / SQLite · Git · Docker Compose · PyTorch
