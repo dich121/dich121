@@ -8,7 +8,7 @@
 
 ### [cpp-heartbeat-monitor](https://github.com/dich121/cpp-heartbeat-monitor)
 
-用 C++17 + Linux epoll 实现的定时任务心跳监控服务：非阻塞 HTTP/1.1 keep-alive、mutex / condition_variable 定时线程、超时 → 恢复正常的状态机，39 个 GoogleTest；ASan/UBSan 与 GitHub Actions CI 通过。
+用 C++17 + Linux epoll 实现的定时任务心跳监控服务：非阻塞 HTTP/1.1 keep-alive、mutex / condition_variable 定时线程、超时 → 恢复正常的状态机，50 个 GoogleTest；ThreadPool 超时回调与 /metrics 指标接口；ASan/UBSan 与 GitHub Actions CI 通过。
 
 ### [cpp-webserver-replica](https://github.com/dich121/cpp-webserver-replica)
 
