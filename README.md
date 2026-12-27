@@ -16,7 +16,7 @@
 
 ### [Healthchecks 复刻版](https://github.com/dich121/healthchecks-replica)
 
-基于 Django 的定时任务心跳监控与告警平台：固定周期 / Cron + 宽限期、事务内状态迁移、`select_for_update`、事务 outbox 去重、通知失败重试与退避、同渠道保序、Webhook HMAC-SHA256 签名；37 个 unittest / Django TestCase 测试。
+基于 Django 的定时任务心跳监控与告警平台：固定周期 / Cron + 宽限期、事务内状态迁移、`select_for_update`、事务 outbox 去重、通知失败重试与退避、同渠道保序、Webhook HMAC-SHA256 签名；新增 healthagent 工具调用层（6 个 JSON Schema 工具、MCP stdio server、OpenAI-compatible function-calling loop），59 个测试。
 
 ### [GreenShield 绿盾](https://github.com/dich121/GreenShield)
 
