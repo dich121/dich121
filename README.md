@@ -12,7 +12,7 @@
 
 ### [cpp-webserver-replica](https://github.com/dich121/cpp-webserver-replica)
 
-基于 MIT 开源项目 linyacool/WebServer 的 C++11 学习复刻：主从 Reactor、epoll ET、EventLoopThreadPool、小根堆定时器与异步日志；在 Ubuntu 24.04 / GCC 13 下验证构建并补充修复与笔记。
+基于 MIT 开源项目 linyacool/WebServer 的 C++11 学习复刻：主从 Reactor、epoll ET、EventLoopThreadPool、小根堆定时器与异步日志；新增 LRU 静态文件缓存、sendfile 大文件传输和管线化解析修复，压测中位提升 2.58×/2.92×。
 
 ### [Healthchecks 复刻版](https://github.com/dich121/healthchecks-replica)
 
